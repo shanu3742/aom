@@ -1,0 +1,27 @@
+{
+  "name": "blog-generator",
+  "version": "1.0.0",
+  "description": "appliction to generate blog using ai tools",
+  "main": "server.ts",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon --env-file=.env src/server.js",
+    "start": "node --env-file=.env src/server.js"
+  },
+  "keywords": [
+    "ai",
+    "ai-agent",
+    "ai-workflow"
+  ],
+  "author": "shanu",
+  "license": "ISC",
+  "dependencies": {
+    "@huggingface/inference": "^4.7.1",
+    "@langchain/community": "^0.3.53",
+    "@langchain/core": "^0.3.72",
+    "cheerio": "^1.1.2",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "langchain": "^0.3.31"
+  }
+}
